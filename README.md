@@ -1,5 +1,9 @@
 # Paperclay Slides
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1454340494.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872143565&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 **纸陶幻灯：用暖纸、陶土橙和克制排版制作可编辑演示文稿。**
 
 Paperclay Slides 将一份路演 PDF 的视觉规则提炼为 24 种占位符版式，并提供 Python 脚本，将结构化内容填入模板、生成原生表格和图表、检查文件结构及渲染预览。
